@@ -1,0 +1,103 @@
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui, sans-serif;}
+
+
+body{background:#eaeef2;color:#111;}
+.wrapper{max-width:960px;margin-inline:auto;padding:2rem 1rem;position:relative;}
+.title{text-align:center;font-size:clamp(1.6rem,4vw,2.3rem);margin-bottom:2rem;}
+.title .icon{font-size:1.3em;vertical-align:-0.2em;}
+.highlight{color:#555;}
+
+
+.tip{
+  position:absolute;
+  background:#cbd0e9;
+  padding:.45rem 1rem;
+  font-size:.9rem;
+  border-radius:4px;
+  font-weight:500;
+}
+.top-left{top:90px;left:0;}
+.top-right{top:90px;right:0;text-align:right;}
+.bottom-left{bottom:15px;left:0;}
+
+.card{
+  background:#1d1b1b;
+  color:#fff;
+  border:2px solid #5c485a;
+  border-radius:10px;
+  padding:2.5rem 1.75rem;
+  margin:3.8rem 0 2.8rem;
+  box-shadow:0 4px 12px rgba(0,0,0,.35);
+  position:relative;
+}
+
+/* GALAXY लोगो – पहिला अक्षर वेगळ्या रंगात  */
+.logo-text{
+  font-size:clamp(2rem,6vw,3.5rem);
+  line-height:1.1;
+  letter-spacing:2px;
+  font-weight:900;
+  text-transform:uppercase;
+  text-shadow:0 0 10px rgba(255,255,255,.35);
+}
+.logo-text::first-letter{
+  color:#ff00a6;
+  font-size:1.1em;
+}
+
+/* डिस्क्रिप्शन  */
+.description{
+  max-width:460px;
+  margin:1rem 0 1.5rem;
+  line-height:1.45;
+  color:#c2c2c2;
+  font-size:.95rem;
+}
+
+/* इमेज ग्रीड  */
+.img-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+  gap:1rem;
+}
+.img-grid img{
+  width:100%;
+  aspect-ratio:1/1;
+  object-fit:cover;
+  border-radius:6px;
+  transition:transform .4s ease, filter .4s ease;
+}
+.img-grid img.round{border-radius:50%;}
+.img-grid img:hover{
+  transform:scale(1.08) rotate(2deg);
+  filter:brightness(115%) contrast(110%);
+  cursor:pointer;
+}
+
+
+::selection{
+  background:#ff00a6;
+  color:#fff;
+}
+
+
+.footer{font-size:.9rem;text-align:center;color:#666;}
+
+
+@media(max-width:520px){
+  .tip{display:none;}     
+  .card{padding:1.5rem 1rem;}
+}
+
+.icon A link{
+color: rgb(7, 225, 249);
+background-color: rgb(214, 238, 4);
+}
+.icon{
+  box-shadow:4px 4px 4px 4px black;
+}
+.icon p {
+  position: relative;
+}
+.para p::before
